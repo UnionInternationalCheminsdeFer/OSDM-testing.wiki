@@ -17,6 +17,8 @@ TODO Josef - "how to request new scenario" write on website
 
 TODO template of SFR to wiki
 
+TODO Anthony to sync the SFR, SSD for Refund in wiki, upload original PDF documents as well.
+
 Josef presented #4 and need to work with scenario types.
 
 NRT, TLT, IRT will be tested in separate scenarios, maybe using ReservationRelations in offer part and offersearchcriteria.
