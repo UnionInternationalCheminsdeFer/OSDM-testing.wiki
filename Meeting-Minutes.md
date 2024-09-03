@@ -16,3 +16,10 @@ TODO Josef - "how to request new scenario" write on website
 - label scenario
 
 TODO template of SFR to wiki
+
+Josef presented #4 and need to work with scenario types.
+
+NRT, TLT, IRT will be tested in separate scenarios, maybe using ReservationRelations in offer part and offersearchcriteria.
+
+
+
