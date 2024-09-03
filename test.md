@@ -1,4 +1,5 @@
-`"refundOffers": [
+```
+"refundOffers": [
 {
 "id": "string",
 "summary": "Refund Offer for Paris-Barcelona Andre Dupont 2022-07-23",
@@ -61,4 +62,4 @@ CONFIDENTIAL
 "_links": […],
 "_links": […]
 }
-`
+```
