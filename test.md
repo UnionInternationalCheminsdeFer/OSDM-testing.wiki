@@ -1,4 +1,4 @@
-```
+```json
 "refundOffers": [
 {
 "id": "string",
