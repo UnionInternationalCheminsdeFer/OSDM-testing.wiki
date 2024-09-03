@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-## 2024-09-30
+## 2024-09-03
 
 Giorgio Biasutto (IBM, Trenitalia) and Nicolas Auneau (SNCF) introduced to the group.
 
