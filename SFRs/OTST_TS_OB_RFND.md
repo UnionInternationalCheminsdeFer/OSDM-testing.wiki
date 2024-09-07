@@ -35,18 +35,18 @@ The trip is based on a single outbound leg
 Verifications:
 * 1-4 Validation by the Offer/Book/Ticket scenario
 * 5 Check that refundOffer are returned with status 
-> * PROPOSED
-> * validUntil  now() + 10mm (value to be checked)
-> *appliedOverruleCode is ommited for the happy flow
-> *The posted fullfillmentId is returned
-> *RefundFee and returnAmount are populated
+    * PROPOSED
+    * validUntil  now() + 10mm (value to be checked)
+    *appliedOverruleCode is ommited for the happy flow
+    *The posted fullfillmentId is returned
+    *RefundFee and returnAmount are populated
 * 6 If implemened, same validation than step 5
 * 7 The refundOffer is part of a booking with the same validation as for step 5
 *8 same verification as step 5, but status = CONFIRMED
 *9 Check following elements
-> *Fullfilments.dtatus = REFUNDED
-> *BookedOffer.Admission.status = REFUNDED
-> *BookedOffer.Admission.refundAmount has a value
+    *Fullfilments.dtatus = REFUNDED
+    *BookedOffer.Admission.status = REFUNDED
+    *BookedOffer.Admission.refundAmount has a value
 
 # OTST_TS_OB_RFND_2: Offer Booking Refund with reason code "Payment Failure" Scenario
 ## Description
@@ -87,18 +87,18 @@ The trip is based on a single outbound leg
 Verifications:
 * 1-4 Validation by the Offer/Book/Ticket scenario
 * 5 Check that refundOffer are returned with status 
-> * PROPOSED
-> * validUntil  now() + 10mm (value to be checked)
-> *appliedOverruleCode = "PAYMENT_FAILURE"
-> *The posted fullfillmentId is returned
-> *RefundFee and returnAmount are populated
+    * PROPOSED
+    * validUntil  now() + 10mm (value to be checked)
+    *appliedOverruleCode = "PAYMENT_FAILURE"
+    *The posted fullfillmentId is returned
+    *RefundFee and returnAmount are populated
 * 6 If implemened, same validation than step 5
 * 7 The refundOffer is part of a booking with the same validation as for step 5
 *8 same verification as step 5, but status = CONFIRMED
 *9 Check following elements
-> *Fullfilments.dtatus = REFUNDED
-> *BookedOffer.Admission.status = REFUNDED
-> *BookedOffer.Admission.refundAmount has a value
+    *Fullfilments.dtatus = REFUNDED
+    *BookedOffer.Admission.status = REFUNDED
+    *BookedOffer.Admission.refundAmount has a value
 
 # OTST_TS_OB_RFND_3: Offer Booking Refund with reason code "CODE_DOES_NOT_EXIST" Scenario
 ## Description
@@ -139,14 +139,14 @@ The trip is based on a single outbound leg
 Verifications:
 * 1-4 Validation by the Offer/Book/Ticket scenario
 * 5 HHTTP code 406 (not acceptable) 
-> * PROPOSED
-> * validUntil  now() + 10mm (value to be checked)
-> *appliedOverruleCode = "PAYMENT_FAILURE"
-> *The posted fullfillmentId is returned
-> *RefundFee and returnAmount are populated
+    * PROPOSED
+    * validUntil  now() + 10mm (value to be checked)
+    *appliedOverruleCode = "PAYMENT_FAILURE"
+    *The posted fullfillmentId is returned
+    *RefundFee and returnAmount are populated
 *6 Check following elements
-> *Fullfilments.dtatus = FULLFILLED
-> *BookedOffer.Admission.status = FULLFILLED
-> *BookedOffer.Admission.refundAmount has no value
+    *Fullfilments.dtatus = FULLFILLED
+    *BookedOffer.Admission.status = FULLFILLED
+    *BookedOffer.Admission.refundAmount has no value
 
 # OTST_TS_OB_OFFER : Offer content display and validation
