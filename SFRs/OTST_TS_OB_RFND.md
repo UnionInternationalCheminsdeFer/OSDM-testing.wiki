@@ -1,4 +1,3 @@
-# OTST_TS_OB_RFND: Offer Booking Refund Scenario
 ## Description
 Scenario with an offer request based on a trip specification, booking request based on the
 response of the offer response. The booking will be fulfilled.
@@ -43,7 +42,10 @@ Verifications:
 * 6 If implemened, same validation than step 5
 * 7 The refundOffer is part of a booking with the same validation as for step 5
 *8 same verification as step 5, but status = CONFIRMED
+* 5 Check that refundOffer are returned with status 
+    * PROPOSED
 *9 Check following elements :
     *Fullfilments.dtatus = REFUNDED
     *BookedOffer.Admission.status = REFUNDED
     *BookedOffer.Admission.refundAmount has a value
+*10 End of teh validation
