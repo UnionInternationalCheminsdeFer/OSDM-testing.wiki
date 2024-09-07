@@ -2,6 +2,7 @@
 * [Meeting Minutes](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/Meeting-Minutes)
 * [SFRs](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/SFRs)
     * [OTST_TS_OB_OFER_01 : Generic Offer display & validation](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_OFER_01)
+    * [OTST_TS_OB_BOOK_01 : Generic Offer display & validation](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_BOOK_01)
     * [OTST_TS_OB_RFND_01 : Full Refund Happy Flow](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_RFND_01)
     * [OTST_TS_OB_RFND_02 : Full Refund Payment_Failure](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_RFND_02)
     * [OTST_TS_OB_RFND_03 : Full Refund CODE_DOES_NOT_EXIST](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_RFND_03)
