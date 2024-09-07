@@ -36,13 +36,13 @@ Verifications:
 * 5 Check that refundOffer are returned with status 
     * PROPOSED
     * validUntil  now() + 10mm (value to be checked):
-    *appliedOverruleCode is ommited for the happy flow
-    *The posted fullfillmentId is returned
+    * appliedOverruleCode is ommited for the happy flow
+    * The posted fullfillmentId is returned
     *RefundFee and returnAmount are populated
 * 6 If implemened, same validation than step 5
 * 7 The refundOffer is part of a booking with the same validation as for step 5
 * 8 same verification as step 5, but status = CONFIRMED
-* 9 Check following elements :
-    *Fullfilments.dtatus = REFUNDED
-    *BookedOffer.Admission.status = REFUNDED
-    *BookedOffer.Admission.refundAmount has a value
+* 9 Check following elements
+    * Fullfilments.status = REFUNDED
+    * BookedOffer.Admission.status = REFUNDED
+    * BookedOffer.Admission.refundAmount has a value
