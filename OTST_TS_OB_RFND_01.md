@@ -46,3 +46,12 @@ Verifications:
     * Fullfilments.status = REFUNDED
     * BookedOffer.Admission.status = REFUNDED
     * BookedOffer.Admission.refundAmount has a value
+
+## Suggested Validations per step
+### Consistency betweem Offer summary info and offersparts on
+* Price : The Overall price should  higher or egal to the sum of the Offer part.
+* Flexibility : 
+    * Full Flexible : Only of all offer parts are Full flexible, otherwise the over is semi flexible
+    * Semi Felxible : If all offer parts have different flexibility
+    * Non Fexible: Only if all offerpart are non flexibles
+* Travel Class : In some cases the travel class of a short leg is lower than the longer one. The Railway could decide to use the Travel class of the longest leg (`need to check if travel class can be flagged as mixed for exemple if trip is based on 2 segments equivalent in duration one in 1st, one in second"`
