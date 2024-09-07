@@ -1,4 +1,4 @@
-`Under construction`
+`Work In Progress`
 # Description
 The scenario will request offers based on the parameters set in the Trip file (Date hour of departure, O&D, Passenger type, etc..;)
 Not knowing the type of offer sent back, the scenario will analyse the response to provide information on the number of offers provided in the "OfferCollectionResponse"
