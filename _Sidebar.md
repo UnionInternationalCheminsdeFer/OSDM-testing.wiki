@@ -1,5 +1,5 @@
 * [Home](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/Home)
 * [Meeting Minutes](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/Meeting-Minutes)
 * [SFRs](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/SFRs)
-    * [OTST_TS_OB_RFND: Refund Scenario](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_RFND)
+    * [OTST_TS_OB_RFND: Full Refund Happy Flow](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_RFND)
 * [SSDs](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/SSDs)
