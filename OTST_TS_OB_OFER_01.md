@@ -11,12 +11,22 @@ The Offer minimum elements to be displayed are
 2. The number of passenger with their type and potentially the list of their reduction cards. 
 2. The number of Legs with their TrainID, O&D info 
 2. For each offer part (depending on its type)
+     * Generic (as part of the AbstractOfferParts)
+          * OfferMode
+          * Products : using the ProductID used : could be one for all legs of the offer or different products per legs.
+          * Trip Legs linked to the admission (could be more than one)
+          * Price
+          * Refundable
+          * Exchangeable
      * ADMISSION
           * Business type for Admission
                * NRT (Non Reserved Ticket) : Open ticket that can be used on any trains at any dates/hour for the trip. We can cnsider that an ADMISSION is an NRT if the parameter isTrainBound and the parameter includedReservation are not used.
                * TLT (Train Link Ticket) : The travel must take a dedicated train at a dedicated date and hour, but it is not mandatory to reserve a physical seat on the train. ADMISSION is an TLT if the parameter isTrainBound is set and the parameter includedReservation are not used.
                * IRT (Integrated Reservation Ticket) : The travel must take a dedicated train at a dedicated date and hour and must have a physical seat reserved. ADMISSION is an IRT if the parameter isTrainBound is set and the parameter includedReservation are set.
                * To be checked : During summer period, DB force the travel to book a seat on international destination but still selling NRT ticket. Meaning you can travel whenever you want, but you need to reserve a seat. An open point on how it is modeled (useing ReservationRequired parameter ?)
-          * ProductID used : could be one ofor all legs of the offer or different products per legs.
-          * Trip Legs linked to the admission (could be more than one)
-          * Passenger linked to this admission(could be more than one). Is there different model on the offer response for invividuals travelling together ? To be checked as for example DB is issue one ticket for all travellers of the booking rather than one ticket per pax.
+     * RESERVATION
+          * Number of availables places (availablePlaces)
+          * NumberOfPrivateCompartments
+     * ANCILLARY
+          * Category
+          * Type
