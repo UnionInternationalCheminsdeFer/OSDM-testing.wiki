@@ -39,7 +39,7 @@ Verifications:
 * 5 HHTTP code 406 (not acceptable) 
     * PROPOSED
     * validUntil  now() + 10mm (value to be checked)
-    * appliedOverruleCode = "PAYMENT_FAILURE"
+    * appliedOverruleCode = "CODE_DOES_NOT_EXIST"
     * The posted fullfillmentId is returned
     * RefundFee and returnAmount are populated
 * 6 Check following elements
