@@ -4,6 +4,8 @@ The scenario will request offers based on the parameters set in the Trip file (D
 Not knowing the type of offer sent back, the scenario will analyse the response to provide information on the number of offers provided in the "OfferCollectionResponse"
 And for the offer that will be selected for the next step of the scenario, display in the report information about the offer for the tester to know what he validated using those Trip parameters.
 ### Offer report display
+Based on the following data struture diagramm 
+![OSDM data structure diagramm](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Offer%20display%20and%20validation%20SFR%20data%20structure.png)
 The Offer minimum elements to be displayed are 
 1. The Offer summary information 
      * minimalPrice
