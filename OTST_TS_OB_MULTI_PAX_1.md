@@ -11,6 +11,7 @@ Generate and send a get booking request
 
 ## Example data
 
+```
 { 
 	"type": " OTST_TS_OB_MULTI_PAX_1", 
 	"currency": "EUR", 
@@ -42,6 +43,7 @@ Generate and send a get booking request
 		}		
 	]
 } 
+```
 
 ## Suggested Validations per step
 1.
