@@ -15,7 +15,8 @@ The trip is based on a single outbound leg
 8. Generate and send a patch refund offer request
 9. Generate and send a get booking request
 ## Example data
-`{
+```
+{
 "type": "OTST_TS_OB_RFND_1",
 "currency": "EUR",
 "service_class": "STANDARD",
@@ -29,7 +30,8 @@ The trip is based on a single outbound leg
 "product_category_short_name": "",
 "vehicle_number": "OSDM_101",
 "operator_code": "urn:uic:rics:1"
-}`
+}
+```
 ## Suggested Validations per step
 Verifications:
 * 1-4 Validation by the Offer/Book/Ticket scenario
