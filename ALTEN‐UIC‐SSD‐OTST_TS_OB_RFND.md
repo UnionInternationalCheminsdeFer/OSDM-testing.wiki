@@ -25,14 +25,14 @@ TODO : Add sequence diagram
 ### 1.3.1 Generate and send a post offer request with a trip specification / get offer
 Endpoint : POST /offers
 Existing validation : 
- Status code 200
- validateOfferConformsToOfferSearchCriteria
- validateOfferResponse
+- Status code 200
+- validateOfferConformsToOfferSearchCriteria
+- validateOfferResponse
 ### 1.3.2 Generate and send a post booking request
 Endpoint : POST /bookings
 Existing validation : 
- Status code 200
- validateBookingResponse
+- Status code 200
+- validateBookingResponse
 ### 1.3.3 Generate and send a post fulfillment request
 Endpoint : POST /bookings/{{booking_id}}/fulfillments
 Existing validation : 
@@ -40,13 +40,13 @@ Existing validation :
 ### 1.3.4 Generate and send a and send a get booking request
 Endpoint : GET /bookings/{{booking_id}}
 Existing validation : 
- Status code 200
- checkFulFilledBooking
+- Status code 200
+- checkFulFilledBooking
 ### 1.3.5 Generate and send a post refund offer request
 Endpoint : POST /booking/{bookingId}/refund-offers
 Existing validation : 
- Status code 200
- refundOffers element is present : pm.expect(pm.response.json().refundOffers).to.not.be.empty;
+- Status code 200
+- refundOffers element is present : pm.expect(pm.response.json().refundOffers).to.not.be.empty;
 Response and new validation : 
 ```json
 "refundOffers": [
@@ -112,7 +112,7 @@ Response and new validation :
 ### 1.3.6 Generate and send a get refund offer request
 Endpoint : GET /bookings/{{bookingId}}/refund-offers/{{refund_id}}
 Existing validation : 
- Status code 200
+- Status code 200
 Response and new validation : 
 ```json
 {
@@ -166,7 +166,7 @@ Response and new validation :
 ### 1.3.7 Generate and send a get booking request
 Endpoint : GET /bookings/{{booking_id}}
 Existing validation : 
- Status code 200
+- Status code 200
 Response and new validation :
 ```json
 {
@@ -245,7 +245,7 @@ Response and new validation :
 ### 1.3.8 Generate and send a patch refund offer request
 Endpoint : PATCH /bookings/{{bookingId}}/refund-offers/{{refund_id}}
 Existing validation : 
- Status code 200
+- Status code 200
 Response and new validation :
 ```json
 {
@@ -316,7 +316,7 @@ Response and new validation :
 ### 1.3.9 Generate and send a get booking request
 Endpoint : GET /bookings/{{booking_id}}
 Existing validation : 
- Status code 200
+- Status code 200
 Response and new validation : 
 ```json
 {
@@ -409,51 +409,51 @@ from step 8
 
 ## 1.4 Variables
 ### 1.4.1 Reused variables
- leg_1_start_stop_place_ref
- leg_1_start_datetime
- leg_1_end_stop_place_ref
- leg_1_end_datetime
- leg_1_product_category_ref
- leg_1_product_category_name
- leg_1_product_category_short_name
- leg_1_vehicle_number
- leg_1_operator_code
- OFFER. SEARCH_CRITERIA_CURRENCY
- OfferPartType.RESERVATION
- ServiceClassType.STANDARD
- TravelClass.SECOND
- FulfillmentOptionType.ETICKET
- FulfillmentMediaType.PDF_A4
- OFFER.PASSENGER_SPECIFICATIONS
- OFFER.SEARCH_CRITERIA
- OFFER.FULFILLMENT_OPTIONS
- SCENARIO_TYPE
- offer_id
- offer
- offers
- booking_external_ref
- booking_id
- passenger_id
- PREBOOKED
- FULFILLED
- refund_id
+- leg_1_start_stop_place_ref
+- leg_1_start_datetime
+- leg_1_end_stop_place_ref
+- leg_1_end_datetime
+- leg_1_product_category_ref
+- leg_1_product_category_name
+- leg_1_product_category_short_name
+- leg_1_vehicle_number
+- leg_1_operator_code
+- OFFER. SEARCH_CRITERIA_CURRENCY
+- OfferPartType.RESERVATION
+- ServiceClassType.STANDARD
+- TravelClass.SECOND
+- FulfillmentOptionType.ETICKET
+- FulfillmentMediaType.PDF_A4
+- OFFER.PASSENGER_SPECIFICATIONS
+- OFFER.SEARCH_CRITERIA
+- OFFER.FULFILLMENT_OPTIONS
+- SCENARIO_TYPE
+- offer_id
+- offer
+- offers
+- booking_external_ref
+- booking_id
+- passenger_id
+- PREBOOKED
+- FULFILLED
+- refund_id
 ### 1.4.2 New variables
- Status
- refundFeeAmount
- refundableAmount
- refundAmount
- fulfillmentsId
- validUntil
- admissionsStatus
- appliedOverruleCode 
- refundOffer
+- Status
+- refundFeeAmount
+- refundableAmount
+- refundAmount
+- fulfillmentsId
+- validUntil
+- admissionsStatus
+- appliedOverruleCode 
+- refundOffer
 
 ## 1.5 Library update (function.js implementation)
 Existing methods has been analysed to keep the format for new method 
 Below is the list of the new methods to implement with parameters
- osdmRefundSearchCriteria(legDefinitions, overruleCode) Matching happy and non-happy flow with mandatory parameter
- osdmRefundSpecification(legDefinitions, overruleCode)  Do we need separate method for Refund specifications ?
- validateRefundResponse(OFFER.PASSENGER_SPECIFICATIONS, OFFER.OVERRULECODE_OPTIONS, refundId, 
+- osdmRefundSearchCriteria(legDefinitions, overruleCode) Matching happy and non-happy flow with mandatory parameter
+- osdmRefundSpecification(legDefinitions, overruleCode)  Do we need separate method for Refund specifications ?
+- validateRefundResponse(OFFER.PASSENGER_SPECIFICATIONS, OFFER.OVERRULECODE_OPTIONS, refundId, 
 SCENARIO_TYPE)
 o validationLogger
 o refundOffers element is present (Correct refund offer is returned)
@@ -467,15 +467,15 @@ o refundableAmount  Used to check: 6;12; 18; 24
 o bookedOffer.admissions.refundAmount  Used to check: 25
 o bookedOffer.admissions.status  Used to check: 26
 o fulfillments.status  Used to check: 27
- checkFulfilledRefund
+- checkFulfilledRefund
 o validationLogger
 o Correct price is used on refund, compared to offer
 o passenger element is present and returned
- validateRefundResponse (PATCH ? Using same checks as validateRefundResponse)
- validateOfferConformsToOfferSearchCriteria(offer)
+- validateRefundResponse (PATCH ? Using same checks as validateRefundResponse)
+- validateOfferConformsToOfferSearchCriteria(offer)
 o Refund is available
 o Refund with OverruleCode is available
- validateGetOfferResponseAfterRefund
+- validateGetOfferResponseAfterRefund
 o validationLogger
 o Refund offers are returned
 o Correct Refund with overruleCode are returned
