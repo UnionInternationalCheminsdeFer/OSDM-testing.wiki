@@ -48,7 +48,7 @@ Existing validation :
  Status code 200
  refundOffers element is present : pm.expect(pm.response.json().refundOffers).to.not.be.empty;
 Response and new validation : 
-````json
+```json
 "refundOffers": [
 {
 "id": "string",
