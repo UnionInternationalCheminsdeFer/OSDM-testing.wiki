@@ -466,7 +466,7 @@ SCENARIO_TYPE)
 9. refundableAmount ==> Used to check: 6;12; 18; 24
 10. bookedOffer.admissions.refundAmount ==> Used to check: 25
 11. bookedOffer.admissions.status ==> Used to check: 26
-fulfillments.status ==> Used to check: 27
+12. fulfillments.status ==> Used to check: 27
 - checkFulfilledRefund
 1. validationLogger
 2. Correct price is used on refund, compared to offer
