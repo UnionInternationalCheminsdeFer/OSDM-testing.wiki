@@ -468,14 +468,14 @@ o bookedOffer.admissions.refundAmount  Used to check: 25
 o bookedOffer.admissions.status  Used to check: 26
 o fulfillments.status  Used to check: 27
 - checkFulfilledRefund
-o validationLogger
-o Correct price is used on refund, compared to offer
-o passenger element is present and returned
+- - validationLogger
+- - Correct price is used on refund, compared to offer
+- - passenger element is present and returned
 - validateRefundResponse (PATCH ? Using same checks as validateRefundResponse)
 - validateOfferConformsToOfferSearchCriteria(offer)
-o Refund is available
-o Refund with OverruleCode is available
+- - Refund is available
+- - Refund with OverruleCode is available
 - validateGetOfferResponseAfterRefund
-o validationLogger
-o Refund offers are returned
-o Correct Refund with overruleCode are returned
+- - validationLogger
+- - Refund offers are returned
+- - Correct Refund with overruleCode are returned
