@@ -455,27 +455,27 @@ Below is the list of the new methods to implement with parameters
 - osdmRefundSpecification(legDefinitions, overruleCode)  Do we need separate method for Refund specifications ?
 - validateRefundResponse(OFFER.PASSENGER_SPECIFICATIONS, OFFER.OVERRULECODE_OPTIONS, refundId, 
 SCENARIO_TYPE)
-o validationLogger
-o refundOffers element is present (Correct refund offer is returned)
-o passenger element is present and returned
-o refundOffer.validUntil  Used to check: 1; 7; 13; 19
-o refundOffer.status  Used to check: 2; 8; 14; 20
-o appliedOverruleCode  Used to check: 3; 9; 15; 21
-o refundOffer.fulfillmentId  Used to check: 4;10; 16; 22
-o refundFee  Used to check: 5; 11; 17; 23
-o refundableAmount  Used to check: 6;12; 18; 24
-o bookedOffer.admissions.refundAmount  Used to check: 25
-o bookedOffer.admissions.status  Used to check: 26
-o fulfillments.status  Used to check: 27
+    validationLogger
+    refundOffers element is present (Correct refund offer is returned)
+    passenger element is present and returned
+    refundOffer.validUntil  Used to check: 1; 7; 13; 19
+    refundOffer.status  Used to check: 2; 8; 14; 20
+    appliedOverruleCode  Used to check: 3; 9; 15; 21
+    refundOffer.fulfillmentId  Used to check: 4;10; 16; 22
+    refundFee  Used to check: 5; 11; 17; 23
+    refundableAmount  Used to check: 6;12; 18; 24
+    bookedOffer.admissions.refundAmount  Used to check: 25
+    bookedOffer.admissions.status  Used to check: 26
+    fulfillments.status  Used to check: 27
 - checkFulfilledRefund
-- - validationLogger
-- - Correct price is used on refund, compared to offer
-- - passenger element is present and returned
+    validationLogger
+    Correct price is used on refund, compared to offer
+    passenger element is present and returned
 - validateRefundResponse (PATCH ? Using same checks as validateRefundResponse)
 - validateOfferConformsToOfferSearchCriteria(offer)
-- - Refund is available
-- - Refund with OverruleCode is available
+    Refund is available
+    Refund with OverruleCode is available
 - validateGetOfferResponseAfterRefund
-- - validationLogger
-- - Refund offers are returned
+    validationLogger
+    Refund offers are returned
  - Correct Refund with overruleCode are returned
