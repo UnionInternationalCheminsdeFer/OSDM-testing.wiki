@@ -451,31 +451,31 @@ from step 8
 ## 1.5 Library update (function.js implementation)
 Existing methods has been analysed to keep the format for new method 
 Below is the list of the new methods to implement with parameters
-- osdmRefundSearchCriteria(legDefinitions, overruleCode) Matching happy and non-happy flow with mandatory parameter
-- osdmRefundSpecification(legDefinitions, overruleCode)  Do we need separate method for Refund specifications ?
+- osdmRefundSearchCriteria(legDefinitions, overruleCode) ==> Matching happy and non-happy flow with mandatory parameter
+- osdmRefundSpecification(legDefinitions, overruleCode) ==> Do we need separate method for Refund specifications ?
 - validateRefundResponse(OFFER.PASSENGER_SPECIFICATIONS, OFFER.OVERRULECODE_OPTIONS, refundId, 
 SCENARIO_TYPE)
 1. validationLogger
-    refundOffers element is present (Correct refund offer is returned)
-    passenger element is present and returned
-    refundOffer.validUntil  Used to check: 1; 7; 13; 19
-    refundOffer.status  Used to check: 2; 8; 14; 20
-    appliedOverruleCode  Used to check: 3; 9; 15; 21
-    refundOffer.fulfillmentId  Used to check: 4;10; 16; 22
-    refundFee  Used to check: 5; 11; 17; 23
-    refundableAmount  Used to check: 6;12; 18; 24
-    bookedOffer.admissions.refundAmount  Used to check: 25
-    bookedOffer.admissions.status  Used to check: 26
-    fulfillments.status  Used to check: 27
+2. refundOffers element is present (Correct refund offer is returned)
+3. passenger element is present and returned
+4. refundOffer.validUntil ==> Used to check: 1; 7; 13; 19
+5. refundOffer.status ==> Used to check: 2; 8; 14; 20
+6. appliedOverruleCode ==> Used to check: 3; 9; 15; 21
+7. refundOffer.fulfillmentId ==> Used to check: 4;10; 16; 22
+8. refundFee ==> Used to check: 5; 11; 17; 23
+9. refundableAmount ==> Used to check: 6;12; 18; 24
+10. bookedOffer.admissions.refundAmount ==> Used to check: 25
+11. bookedOffer.admissions.status ==> Used to check: 26
+fulfillments.status ==> Used to check: 27
 - checkFulfilledRefund
-    validationLogger
-    Correct price is used on refund, compared to offer
-    passenger element is present and returned
+1. validationLogger
+2. Correct price is used on refund, compared to offer
+3. passenger element is present and returned
 - validateRefundResponse (PATCH ? Using same checks as validateRefundResponse)
 - validateOfferConformsToOfferSearchCriteria(offer)
-    Refund is available
-    Refund with OverruleCode is available
+1. Refund is available
+2. Refund with OverruleCode is available
 - validateGetOfferResponseAfterRefund
-    validationLogger
-    Refund offers are returned
+1. validationLogger
+2. Refund offers are returned
  - Correct Refund with overruleCode are returned
