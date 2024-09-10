@@ -478,4 +478,4 @@ o fulfillments.status  Used to check: 27
 - validateGetOfferResponseAfterRefund
 - - validationLogger
 - - Refund offers are returned
-- - Correct Refund with overruleCode are returned
+ - Correct Refund with overruleCode are returned
