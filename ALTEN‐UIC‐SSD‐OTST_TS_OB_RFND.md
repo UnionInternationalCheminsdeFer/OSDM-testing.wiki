@@ -455,7 +455,7 @@ Below is the list of the new methods to implement with parameters
 - osdmRefundSpecification(legDefinitions, overruleCode)  Do we need separate method for Refund specifications ?
 - validateRefundResponse(OFFER.PASSENGER_SPECIFICATIONS, OFFER.OVERRULECODE_OPTIONS, refundId, 
 SCENARIO_TYPE)
-    validationLogger
+1. validationLogger
     refundOffers element is present (Correct refund offer is returned)
     passenger element is present and returned
     refundOffer.validUntil  Used to check: 1; 7; 13; 19
