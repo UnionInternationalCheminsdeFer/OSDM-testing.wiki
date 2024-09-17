@@ -1,5 +1,11 @@
 # Meeting Minutes
 
+## 2024-09-17
+
+- All issues must be created via Issues section of github repository. project board doesn't allow issue addition. Linking to the project board is now restricted to admins, will be investigated separately.
+- First scenarions: Patrick will send email with summary how to check prices of refundoffer and booking (parts)/fulfillments
+- We need SFR for #4 new data file format
+
 ## 2024-09-03
 
 Giorgio Biasutto (IBM, Trenitalia) and Nicolas Auneau (SNCF) introduced to the group.
