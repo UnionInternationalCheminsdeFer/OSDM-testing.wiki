@@ -48,3 +48,7 @@ Verifications:
     * Fullfilments.status = REFUNDED
     * BookedOffer.Admission.status = REFUNDED
     * BookedOffer.Admission.refundAmount has a value
+* 9 Validate the price comparing the refundableAmount (the refund amount calaculated based on the refund condition for this booking minus the refund fees) 
+![OSDM RefundableAmount description](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Refund_RefundableAmount%20checks.png)
+with the sum of the refundableamount of the of the refundOfferBreakDownItems. 
+![OSDM RefundOfferBreakdownitem description](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Refund_refundOfferBreakDownItems%20checks.png)
