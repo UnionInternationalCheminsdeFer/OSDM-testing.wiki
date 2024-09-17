@@ -12,6 +12,7 @@ it was decided that refundOffers do not need to be persisted. Therefore, after p
 The trip is based on a single outbound leg.
 ## 1.2 Sequence diagram
 TODO : Add sequence diagram
+![OTST_TS_OB_RFND Sequence diagram](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/3_refund_scenario_implementation/images/SSD/diagram_sequence.png)
 ## 1.3 Steps
 1. Generate and send a post offer request with a trip specification
 2. Generate and send a post booking request
