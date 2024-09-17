@@ -438,14 +438,19 @@ from step 8
 - FULFILLED
 - refund_id
 ### 1.4.2 New variables
-- Status
+- status
+- bookingConfirmedPrice
+- refunFee
 - refundFeeAmount
 - refundableAmount
 - refundAmount
+- fulfillments
 - fulfillmentsId
 - validUntil
+- validUntilBookedOffers
 - admissionsStatus
-- appliedOverruleCode 
+- appliedOverruleCode
+- expectedOverruleCode
 - refundOffer
 
 ## 1.5 Library update (function.js implementation)
@@ -453,6 +458,13 @@ Existing methods has been analysed to keep the format for new method
 Below is the list of the new methods to implement with parameters
 - osdmRefundSearchCriteria(legDefinitions, overruleCode) ==> Matching happy and non-happy flow with mandatory parameter
 - osdmRefundSpecification(legDefinitions, overruleCode) ==> Do we need separate method for Refund specifications ?
+- displayOfferResponse
+- displayBookingResponse
+- displayFulFilledBookig
+- checkFulfilledRefund
+    - validationLogger
+    - Correct price is used on refund, compared to offer
+    - passenger element is present and returned
 - validateRefundResponse(OFFER.PASSENGER_SPECIFICATIONS, OFFER.OVERRULECODE_OPTIONS, refundId, 
 SCENARIO_TYPE)
     - validationLogger
@@ -467,11 +479,8 @@ SCENARIO_TYPE)
     - bookedOffer.admissions.refundAmount ==> Used to check: 25
     - bookedOffer.admissions.status ==> Used to check: 26
     - fulfillments.status ==> Used to check: 27
-- checkFulfilledRefund
-    - validationLogger
-    - Correct price is used on refund, compared to offer
-    - passenger element is present and returned
-- validateRefundResponse (PATCH ? Using same checks as validateRefundResponse)
+- validateGetBookingResponseBeforeRefund
+- validatePatchRefundResponse(PATCH ? Using same checks as validateRefundResponse)
 - validateOfferConformsToOfferSearchCriteria(offer)
     - Refund is available
     - Refund with OverruleCode is available
