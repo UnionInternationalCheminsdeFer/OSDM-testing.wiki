@@ -52,3 +52,5 @@ Verifications:
 ![OSDM RefundableAmount description](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Refund_RefundableAmount%20checks.png)
 with the sum of the refundableamount of the of the refundOfferBreakDownItems. 
 ![OSDM RefundOfferBreakdownitem description](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Refund_refundOfferBreakDownItems%20checks.png)
+
+The refundable amount should be equal to the "refund amount found in "refundamount" in the referenced offerpart (admission, reservation, ancillaries) provided with a get booking after refund minus the refundFee of the RefundOfferBreakdownitem provided as a post refund request.
