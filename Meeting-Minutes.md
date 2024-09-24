@@ -1,5 +1,10 @@
 # Meeting Minutes
 
+## 2024-09-24
+
+* #4 file format proposal reviewed and agreed
+* #10 TripId in offers API will not be tested for now
+
 ## 2024-09-17
 
 - All issues must be created via Issues section of github repository. project board doesn't allow issue addition. Linking to the project board is now restricted to admins, will be investigated separately.
