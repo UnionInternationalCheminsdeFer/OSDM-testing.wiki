@@ -4,6 +4,7 @@
 
 * #4 file format proposal reviewed and agreed
 * #10 TripId in offers API will not be tested for now
+* #18 and #21 are duplicates - check with tech group how the API provider should work with properties that doesn't accept for passenger. If providers can ignore the values, scenario needs to be configurable what properties should be sent.
 
 ## 2024-09-17
 
