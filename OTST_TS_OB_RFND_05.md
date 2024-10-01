@@ -1,0 +1,2 @@
+As agreed during the 1st October OTST meeting, this SFR remains empty as all is already defined in the Improve usage of "type" from data_file
+[#4](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/issues/4) to know how to manage the merge of all scenarios with reason codes in a unique scenario
