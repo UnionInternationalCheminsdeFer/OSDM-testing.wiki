@@ -7,7 +7,8 @@ The scenario presumes that the following API calls have already been invoked:
 the scenario is based on a one leg, one passenger booking. The booking is therefore related to only one of the offerIds proposed in the response to the POST /offers invocation.
 
 ## Fulfillment report display
-[Fulfillement fields](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Fulfillement%20required%20data.png)
+
+![Fulfillment fields](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Fulfillement%20required%20data.png)
 
 The fulfillemt minimum elements to be displayed are
 
