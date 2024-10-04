@@ -18,8 +18,8 @@ The fulfillemt minimum elements to be displayed are
 * createdOn: the creation timestamp of the fulfillment
 * controlNumber: Ticket Control Number
 * fulfillmentDocuments containing
-medium: 
-type: 
-content: 
-format: 
+1. medium: 
+2. type: 
+3. content: 
+4. format: 
 
