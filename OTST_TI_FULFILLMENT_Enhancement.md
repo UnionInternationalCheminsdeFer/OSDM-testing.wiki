@@ -12,5 +12,14 @@ the scenario is based on a one leg, one passenger booking. The booking is theref
 
 The fulfillemt minimum elements to be displayed are
 
-* 
+* id: unique id of the fulfillmet
+* status: the status of fulfillment
+* bookingRef: the id of the booking the fulfillment is part of
+* createdOn: the creation timestamp of the fulfillment
+* controlNumber: Ticket Control Number
+* fulfillmentDocuments containing
+medium: 
+type: 
+content: 
+format: 
 
