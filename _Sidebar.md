@@ -11,4 +11,5 @@
     * [OTST_TS_OB_MULTI_LEG_1 ](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_MULTI_LEG_1)
     * [OTST_TS_OB_MULTI_PAX_1 ](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_MULTI_PAX_1)
     * [OTST_TI_FULFILLMENT_Enhancement ](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TI_FULFILLMENT_Enhancement)
+    * [OTST_TS_SNCF_PAX_INFO_UPD ](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_SNCF_PAX_INFO_UPD)
 * [SSDs](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/SSDs)
