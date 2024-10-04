@@ -18,8 +18,8 @@ The fulfillemt minimum elements to be displayed are
 * createdOn: the creation timestamp of the fulfillment
 * controlNumber: Ticket Control Number
 * fulfillmentDocuments containing
-> > 1. medium: 
-> > 2. type: 
-> > 3. content: 
-> > 4. format: 
+> > 1. medium: media type of the fulfillemt (e.g. PDF_A4)
+> > 2. type: type of the fulfillemt (e.g. ticket)
+> > 3. content: base64 encoded binary of the actual fulfillment document
+> > 4. format: physical format of the document provided in the content field in Mime-Type format, e.g. application/pdf
 
