@@ -23,3 +23,4 @@ The fulfillemt minimum elements to be displayed are
 > > 3. content: base64 encoded binary of the actual fulfillment document
 > > 4. format: physical format of the document provided in the content field in Mime-Type format, e.g. application/pdf
 
+## Seggested Validations
