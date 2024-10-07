@@ -4,7 +4,7 @@ The scenario presumes that the following API calls have already been invoked:
 * Post /offers (in order to collect the available offers, related to search criteria used)
 * Post /bookings (in order to obtain a bookingid related to the booking of the selected offer)
 
-the scenario is based on a one leg, one passenger booking. The booking is therefore related to only one of the offerIds proposed in the response to the POST /offers invocation.
+the scenario is based on a one leg, one passenger booking. The booking is therefore related to only one of the offerIds proposed in the response to the POST /offers invocation. The fulfillment document is returned directly in the content field
 
 ## Fulfillment report display
 
