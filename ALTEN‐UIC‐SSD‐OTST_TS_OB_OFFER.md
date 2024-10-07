@@ -6,7 +6,7 @@ After fulfilling the booking request a refund, retrieve it, patch it with status
 processed correctly.
 The trip is based on a single outbound leg.
 ## 1.2 Sequence diagram
-![OTST_TS_OB_RFND Sequence diagram](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/3_refund_scenario_implementation/images/SSD/diagram_sequence.png)
+![OTST_TS_OB_RFND Sequence diagram](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/3_refund_scenario_implementation/images/SSD/diagram_sequence_offer.png)
 ## 1.3 Steps
 1. Generate and send a post offer request with a trip specification
 2. Generate and send a post booking request
