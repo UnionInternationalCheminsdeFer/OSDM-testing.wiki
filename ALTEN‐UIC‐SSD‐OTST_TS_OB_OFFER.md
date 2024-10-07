@@ -24,27 +24,25 @@ Existing validation :
 - Status code 200
 
 New validation :
-- Offer index Details:
+- **Offer index Details:**
     - Minimal Price amount: offer.offerSummary.minimalPrice.amount
     - Overall Flexibility: offer.offerSummary.overallFlexibility
     - Overall ServiceClass: offer.offerSummary.overallServiceClass.name
     - Overall TravelClass: offer.offerSummary.overallTravelClass
     - Overall AccommodationType: offer.offerSummary.overallAccommodationType
     - Overall AccommodationSubType: offer.offerSummary.overallAccommodationSubType
-    - Admission Offer Part partIndex:
+    - **Admission Offer Part partIndex:**
         - Summary: admissionPart.summary
-        - Price: admissionPart.price.amount} admissionPart.price.currency
+        - Price: admissionPart.price.amount admissionPart.price.currency
     - Included Reservations:
-        - Reservation reservationIndex:
+        - **Reservation reservationIndex:**
             - ID: reservation.id
             - Summary: reservation.summary
             - Created On: reservation.createdOn
             - Valid From: reservation.validFrom
             - Valid Until: reservation.validUntil
-            - Price: reservation.price.amount} reservation.price.currency
-
-
-            -   Product productIndex:
+            - Price: reservation.price.amount reservation.price.currency
+            - **Product productIndex:**
                 - Product Summary: product.summary
                 - Product Type: product.type
                 - Train is bound: product.isTrainBound
@@ -52,7 +50,7 @@ New validation :
                 - NRT: Train is not bound, and no included reservations
                 - TLT: Train is bound, but no included reservations
                 - IRT: Train is bound, and included reservations present
-    - Number of passengers: response.anonymousPassengerSpecifications.length
+    - **Number of passengers: response.anonymousPassengerSpecifications.length**
         - Type: response.anonymousPassengerSpecifications.map
         - Cards: response.anonymousPassengerSpecifications.map
         - Trip tripIndex Summary: trip.summary
