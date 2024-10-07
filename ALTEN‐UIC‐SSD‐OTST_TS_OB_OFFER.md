@@ -46,9 +46,9 @@ New validation :
             - Product Type: product.type
             - Train is bound: product.isTrainBound
         - **Business type:**
-            - NRT: Train is not bound, and no included reservations
-            - TLT: Train is bound, but no included reservations
-            - IRT: Train is bound, and included reservations present
+            - NRT: Train is not bound, and no included reservations (isTrainBound & includedReservations values)
+            - TLT: Train is bound, but no included reservations (isTrainBound & includedReservations values)
+            - IRT: Train is bound, and included reservations present (isTrainBound & includedReservations values)
     - **Number of passengers: response.anonymousPassengerSpecifications.length**
         - Type: response.anonymousPassengerSpecifications.map
         - Cards: response.anonymousPassengerSpecifications.map
