@@ -22,6 +22,7 @@ Existing validation :
 Endpoint : GET /availabilities/place-map
 Existing validation : 
 - Status code 200
+
 New validation :
 - Offer index Details:
     - Minimal Price amount: offer.offerSummary.minimalPrice.amount
@@ -33,12 +34,10 @@ New validation :
     - Number of passengers: response.anonymousPassengerSpecifications.length
         - Type: response.anonymousPassengerSpecifications.map
         - Cards: response.anonymousPassengerSpecifications.map
-        - 
         - Trip tripIndex Summary: trip.summary
         - Number of trip legs: trip.legs.length
         - Start Time: trip.startTime
         - End Time: trip.endTime
-
             - Leg legIndex Details:
                 - Start Stop Place Name: leg.timedLeg.start.stopPlaceName
                 - End Stop Place Name: leg.timedLeg.end.stopPlaceName
