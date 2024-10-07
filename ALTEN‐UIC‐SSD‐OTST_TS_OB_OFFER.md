@@ -78,83 +78,40 @@ Existing validation :
 
 
 ## 1.4 Variables
-### 1.4.1 Reused variables
-- leg_1_start_stop_place_ref
-- leg_1_start_datetime
-- leg_1_end_stop_place_ref
-- leg_1_end_datetime
-- leg_1_product_category_ref
-- leg_1_product_category_name
-- leg_1_product_category_short_name
-- leg_1_vehicle_number
-- leg_1_operator_code
-- OFFER. SEARCH_CRITERIA_CURRENCY
-- OfferPartType.RESERVATION
-- ServiceClassType.STANDARD
-- TravelClass.SECOND
-- FulfillmentOptionType.ETICKET
-- FulfillmentMediaType.PDF_A4
-- OFFER.PASSENGER_SPECIFICATIONS
-- OFFER.SEARCH_CRITERIA
-- OFFER.FULFILLMENT_OPTIONS
-- SCENARIO_TYPE
-- offer_id
-- offer
-- offers
-- booking_external_ref
-- booking_id
-- passenger_id
-- PREBOOKED
-- FULFILLED
-- refund_id
-### 1.4.2 New variables
-- status
-- bookingConfirmedPrice
-- refunFee
-- refundFeeAmount
-- refundableAmount
-- refundAmount
-- fulfillments
-- fulfillmentsId
-- validUntil
-- validUntilBookedOffers
-- admissionsStatus
-- appliedOverruleCode
-- expectedOverruleCode
-- refundOffer
+### 1.4.1 New variables
+- offer.offerSummary.minimalPrice.amount
+- offer.offerSummary.overallFlexibility
+- offer.offerSummary.overallServiceClass.name
+- offer.offerSummary.overallTravelClass
+- offer.offerSummary.overallAccommodationType
+- offer.offerSummary.overallAccommodationSubType
+- admissionPart.summary
+- admissionPart.price.amount
+- admissionPart.price.currency
+- reservation.id
+- reservation.summary
+- reservation.createdOn
+- reservation.validFrom
+- reservation.validUntil
+- reservation.price.amount
+- reservation.price.currency
+- product.summary
+- product.type
+- product.isTrainBound
+- response.anonymousPassengerSpecifications.length
+- response.anonymousPassengerSpecifications.map
+- response.anonymousPassengerSpecifications.map
+- trip.summary
+- trip.legs.length
+- trip.startTime
+- trip.endTime
+- leg.timedLeg.start.stopPlaceName
+- leg.timedLeg.end.stopPlaceName
+- leg.timedLeg.service.vehicleNumbers
+- leg.timedLeg.service.lineNumbers
+
 
 ## 1.5 Library update (function.js implementation)
 Existing methods has been analysed to keep the format for new method 
 Below is the list of the new methods to implement with parameters
-- osdmRefundSearchCriteria(legDefinitions, overruleCode) ==> Matching happy and non-happy flow with mandatory parameter
-- osdmRefundSpecification(legDefinitions, overruleCode) ==> Do we need separate method for Refund specifications ?
 - displayOfferResponse
-- displayBookingResponse
-- displayFulFilledBookig
-- checkFulfilledRefund
-    - validationLogger
-    - Correct price is used on refund, compared to offer
-    - passenger element is present and returned
-- validateRefundResponse(OFFER.PASSENGER_SPECIFICATIONS, OFFER.OVERRULECODE_OPTIONS, refundId, 
-SCENARIO_TYPE)
-    - validationLogger
-    - refundOffers element is present (Correct refund offer is returned)
-    - passenger element is present and returned
-    - refundOffer.validUntil ==> Used to check: 1; 7; 13; 19
-    - refundOffer.status ==> Used to check: 2; 8; 14; 20
-    - appliedOverruleCode ==> Used to check: 3; 9; 15; 21
-    - refundOffer.fulfillmentId ==> Used to check: 4;10; 16; 22
-    - refundFee ==> Used to check: 5; 11; 17; 23
-    - refundableAmount ==> Used to check: 6;12; 18; 24
-    - bookedOffer.admissions.refundAmount ==> Used to check: 25
-    - bookedOffer.admissions.status ==> Used to check: 26
-    - fulfillments.status ==> Used to check: 27
-- validateGetBookingResponseBeforeRefund
-- validatePatchRefundResponse(PATCH ? Using same checks as validateRefundResponse)
-- validateOfferConformsToOfferSearchCriteria(offer)
-    - Refund is available
-    - Refund with OverruleCode is available
-- validateGetOfferResponseAfterRefund
-    - validationLogger
-    - Refund offers are returned
- - Correct Refund with overruleCode are returned
