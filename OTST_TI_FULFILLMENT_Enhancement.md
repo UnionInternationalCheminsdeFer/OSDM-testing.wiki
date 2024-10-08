@@ -53,9 +53,9 @@ POST /bookings/{bookingId}/fulfillments response should respect the following re
 
 ### Verifications inside the pdf document
 TODO
-* <passenger data cross verifications>
-* <purchaser data cross verifications>
-* <offer data cross verifications>
-* <price data cross verifications>
-* <accomodation cross verifications>
+* passenger data cross verifications
+* purchaser data cross verifications
+* offer data cross verifications
+* price data cross verifications
+* accomodation cross verifications
 
