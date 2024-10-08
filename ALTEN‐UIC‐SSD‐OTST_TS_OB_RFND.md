@@ -39,7 +39,7 @@ Existing validation :
 Endpoint : POST /bookings/{{booking_id}}/fulfillments
 
 Existing validation : 
- Status code 200
+- Status code 200
 ### 1.3.4 Generate and send a and send a get booking request
 Endpoint : GET /bookings/{{booking_id}}
 
