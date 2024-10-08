@@ -37,3 +37,12 @@ POST /bookings/{bookingId}/fulfillments should respect the following relations
 * fulfillments[0].bookingRef is equal to the bookingid in POST /bookings/{bookingId}/fulfillments request (equal also to the booking.id field in the POST /bookings response)
 * createdOn should be the current timestamp
 * status = FULFILLED
+* fulfillments[0].fulfillmentDocuments should contain
+
+`  "fulfillmentDocuments": [   {`
+      `"medium": "PDF_A4",`
+      `"type": "TICKET",`
+      `"content": "<the content>",`
+      `"format": "application/pdf"`
+   `}]`
+
