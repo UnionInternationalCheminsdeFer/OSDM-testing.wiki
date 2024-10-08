@@ -48,6 +48,7 @@ Existing validation :
 - checkFulFilledBooking
 ### 1.3.5 Generate and send a post refund offer request
 Endpoint : POST /booking/{bookingId}/refund-offers
+
 Overrule Code possible values in POST refund body :
 - PAYMENT_FAILURE
 - CODE_DOES_NOT_EXIST
