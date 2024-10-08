@@ -2,7 +2,7 @@
 The scenario presumes that the following API calls have already been invoked:
 
 * POST /offers (in order to collect the available offers, related to search criteria used)
-* POST /bookings (in order to obtain a bookingid related to the booking of the selected offer) related to a seat accomodation
+* POST /bookings (in order to obtain a bookingid related to the booking of the selected offer - the offer concerns a seat accomodation
 
 The scenario includes
 
@@ -35,8 +35,8 @@ The fulfillemt minimum elements to be displayed are
 > > 3. content: base64 encoded binary of the actual fulfillment document
 > > 4. format: physical format of the document provided in the content field in Mime-Type format, e.g. application/pdf
 
-## Seggested Validations
-POST /bookings/{bookingId}/fulfillments should respect the following relations
+## Suggested Validations
+POST /bookings/{bookingId}/fulfillments response should respect the following relations
 * fulfillments[0].bookingRef is equal to the bookingid in POST /bookings/{bookingId}/fulfillments request (equal also to the booking.id field in the POST /bookings response)
 * createdOn should be the current timestamp
 * status = FULFILLED
