@@ -52,6 +52,7 @@ Overrule Code possible values in POST refund body :
 Existing validation : 
 - Status code 200
 - refundOffers element is present : pm.expect(pm.response.json().refundOffers).to.not.be.empty;
+
 Response and new validation : 
 ```json
 "refundOffers": [
@@ -118,6 +119,7 @@ Response and new validation :
 Endpoint : GET /bookings/{{bookingId}}/refund-offers/{{refund_id}}
 Existing validation : 
 - Status code 200
+
 Response and new validation : 
 ```json
 {
@@ -172,6 +174,7 @@ Response and new validation :
 Endpoint : GET /bookings/{{booking_id}}
 Existing validation : 
 - Status code 200
+
 Response and new validation :
 ```json
 {
@@ -251,6 +254,7 @@ Response and new validation :
 Endpoint : PATCH /bookings/{{bookingId}}/refund-offers/{{refund_id}}
 Existing validation : 
 - Status code 200
+
 Response and new validation :
 ```json
 {
@@ -322,6 +326,7 @@ Response and new validation :
 Endpoint : GET /bookings/{{booking_id}}
 Existing validation : 
 - Status code 200
+
 Response and new validation : 
 ```json
 {
