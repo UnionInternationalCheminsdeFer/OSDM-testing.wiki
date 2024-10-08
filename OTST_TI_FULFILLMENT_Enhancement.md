@@ -13,8 +13,10 @@ Scenario notes:
 * The scenario is based on a one leg, one passenger booking.
 * The booking is therefore related to only one of the offers (offer[i]) proposed in the response to the POST /offers invocation. 
 * The offer[i].admissionOfferParts[0].availableFulfillmentOptions related to this offerId contains
+
  `"type": "ETICKET",`\
-               `"media": "PDF_A4"`\
+ `"media": "PDF_A4"`
+
 * The fulfillment document is returned in the content field
 
 
@@ -47,5 +49,5 @@ POST /bookings/{bookingId}/fulfillments response should respect the following re
       `"type": "TICKET",`\
       `"content": "<the content>",`\
       `"format": "application/pdf"`\
-   `}]`\
+   `}]`
 
