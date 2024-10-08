@@ -5,10 +5,14 @@ The scenario presumes that the following API calls have already been invoked:
 * Post /bookings (in order to obtain a bookingid related to the booking of the selected offer)
 
 The scenario is based on a one leg, one passenger booking.
+
 The booking is therefore related to only one of the offers (offer[i]) proposed in the response to the POST /offers invocation. 
+
 The offer[i].admissionOfferParts[0].availableFulfillmentOptions related to this offerId contains
- `              "type": "ETICKET",`
+
+ `"type": "ETICKET",`
                `"media": "PDF_A4"`
+
 The fulfillment document is returned in the content field
 
 ## Fulfillment report display
