@@ -1,19 +1,22 @@
 # Description
 The scenario presumes that the following API calls have already been invoked:
 
-* Post /offers (in order to collect the available offers, related to search criteria used)
-* Post /bookings (in order to obtain a bookingid related to the booking of the selected offer)
+* POST /offers (in order to collect the available offers, related to search criteria used)
+* POST /bookings (in order to obtain a bookingid related to the booking of the selected offer) related to a seat accomodation
 
-The scenario is based on a one leg, one passenger booking.
+The scenario includes
 
-The booking is therefore related to only one of the offers (offer[i]) proposed in the response to the POST /offers invocation. 
+* POST /bookings/{bookingId}/fulfillments call using the bookingId returned in the POST /bookings invocation 
 
-The offer[i].admissionOfferParts[0].availableFulfillmentOptions related to this offerId contains
+Scenario notes:
 
+* The scenario is based on a one leg, one passenger booking.
+* The booking is therefore related to only one of the offers (offer[i]) proposed in the response to the POST /offers invocation. 
+* The offer[i].admissionOfferParts[0].availableFulfillmentOptions related to this offerId contains
  `"type": "ETICKET",`
                `"media": "PDF_A4"`
+* The fulfillment document is returned in the content field
 
-The fulfillment document is returned in the content field
 
 ## Fulfillment report display
 
