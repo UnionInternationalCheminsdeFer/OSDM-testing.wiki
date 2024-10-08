@@ -24,3 +24,7 @@ The fulfillemt minimum elements to be displayed are
 > > 4. format: physical format of the document provided in the content field in Mime-Type format, e.g. application/pdf
 
 ## Seggested Validations
+POST /bookings/{bookingId}/fulfillments should respect the following relations
+* fulfillments[0].bookingRef is equal to the bookingid in POST /bookings/{bookingId}/fulfillments request (equal also to the booking.id field in the POST /bookings response)
+* createdOn should be the current timestamp
+* status = FULFILLED
