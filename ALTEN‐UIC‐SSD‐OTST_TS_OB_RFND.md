@@ -24,21 +24,25 @@ The trip is based on a single outbound leg.
 9. Generate and send a get booking request
 ### 1.3.1 Generate and send a post offer request with a trip specification / get offer
 Endpoint : POST /offers
+
 Existing validation : 
 - Status code 200
 - validateOfferConformsToOfferSearchCriteria
 - validateOfferResponse
 ### 1.3.2 Generate and send a post booking request
 Endpoint : POST /bookings
+
 Existing validation : 
 - Status code 200
 - validateBookingResponse
 ### 1.3.3 Generate and send a post fulfillment request
 Endpoint : POST /bookings/{{booking_id}}/fulfillments
+
 Existing validation : 
  Status code 200
 ### 1.3.4 Generate and send a and send a get booking request
 Endpoint : GET /bookings/{{booking_id}}
+
 Existing validation : 
 - Status code 200
 - checkFulFilledBooking
@@ -117,6 +121,7 @@ Response and new validation :
 
 ### 1.3.6 Generate and send a get refund offer request
 Endpoint : GET /bookings/{{bookingId}}/refund-offers/{{refund_id}}
+
 Existing validation : 
 - Status code 200
 
@@ -172,6 +177,7 @@ Response and new validation :
 
 ### 1.3.7 Generate and send a get booking request
 Endpoint : GET /bookings/{{booking_id}}
+
 Existing validation : 
 - Status code 200
 
@@ -252,6 +258,7 @@ Response and new validation :
 
 ### 1.3.8 Generate and send a patch refund offer request
 Endpoint : PATCH /bookings/{{bookingId}}/refund-offers/{{refund_id}}
+
 Existing validation : 
 - Status code 200
 
@@ -324,6 +331,7 @@ Response and new validation :
 ```
 ### 1.3.9 Generate and send a get booking request
 Endpoint : GET /bookings/{{booking_id}}
+
 Existing validation : 
 - Status code 200
 
