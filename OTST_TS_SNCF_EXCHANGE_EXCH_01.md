@@ -22,8 +22,10 @@ Step 5:
 * exchangePrice / amount
 * fulFillments
 * offerID
+
 Step 6:
 * Status PREBOOKED
+
 Step 7:
 * Status : FULFILLED
 
