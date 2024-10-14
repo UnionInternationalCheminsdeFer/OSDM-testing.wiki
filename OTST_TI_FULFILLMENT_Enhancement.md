@@ -89,7 +89,7 @@ TBD
       `"email": "test@test.it",` \
       `"phoneNumber": "10101010"` \
     `}` \
-  `}` \
+  `}` 
 
 * offer data cross verifications
 * price data cross verifications
