@@ -47,7 +47,7 @@ the fulfillemt minimum elements to be displayed are
 > > 4. format: physical format of the document provided in the content field in Mime-Type format, e.g. application/pdf
 
 # Suggested Validations
-POST /bookings/{bookingId}/fulfillments response should respect the following relations
+POST /bookings/{bookingId}/fulfillments (or the GET /bookings/{bookingId}) response should respect the following relations
 * fulfillments[0].bookingRef is equal to the bookingid in POST /bookings/{bookingId}/fulfillments request (equal also to the booking.id field in the POST /bookings response)
 * createdOn should be the timestamp of the POST /bookings/{bookingId}/fulfillments execution
 * status = FULFILLED
@@ -82,12 +82,14 @@ TBD
 
 * purchaser data contained in the document should match the fulfillment document provider supported data subset of the last version of the purchaser received by the provider via the POST /bookings or the PATCH /bookings/{bookingId}/purchaser API call. In this scenario (no patch) the data should match the data contained in POST /bookings request e.g.
 
-{"detail":    {
-      "firstName": "Name1Changed",
-      "lastName": "Surname1Changed",
-      "email": "test@test.it",
-      "phoneNumber": "10101010"
-   }}
+`  "purchaser": {` \
+    `"detail": {` \
+      `"firstName": "purchaserName",` \
+      `"lastName": "purchaserSurname",` \
+      `"email": "test@test.it",` \
+      `"phoneNumber": "10101010"` \
+    `}` \
+  `}` \
 
 * offer data cross verifications
 * price data cross verifications
