@@ -26,7 +26,7 @@ Scenario notes:
 
 ![Fulfillment fields](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Fulfillement%20required%20data.png)
 
-The Fulfillment can be retrieved directly in the response of the POST /bookings/{bookingId}/fulfillments invocation in case of synchronous production and delivery of the fulfillmentDocument. It is possible also to deliver the fulfillmentDocument asynchronously. In this case the POST /bookings/{bookingId}/fulfillments can return a Code = 202 and a response containing optionally only a **warnings **section.
+The Fulfillment can be retrieved directly in the response of the POST /bookings/{bookingId}/fulfillments invocation in case of synchronous production and delivery of the fulfillmentDocument. It is possible also to deliver the fulfillmentDocument asynchronously. In this case the POST /bookings/{bookingId}/fulfillments can return a Code = 202 and a response containing optionally only a **warnings** section.
 The fullfillment can be retrieved with a GET /bookings/{bookingId} API call
 
 The fulfillemt minimum elements to be displayed are
