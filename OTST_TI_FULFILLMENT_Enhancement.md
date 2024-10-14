@@ -1,13 +1,13 @@
 # Description
 The scenario presumes that the following API calls have already been invoked:
 
-* POST /offers (in order to collect the available offers, related to search criteria used)
-* POST /bookings (in order to obtain a bookingid related to the booking of the selected offer - the offer concerns a seat accomodation for one passenger on one leg
+* **POST /offers** (in order to collect the available offers, related to search criteria used)
+* **POST /bookings** (in order to obtain a bookingid related to the booking of the selected offer - the offer concerns a seat accomodation for one passenger on one leg
 
 The scenario includes
 
-* POST /bookings/{bookingId}/fulfillments call using the bookingId returned in the POST /bookings invocation 
-* optionally (in case of Code=200 in response to the previous API call) GET /bookings/{bookingId} call using the bookingId returned in the POST /bookings invocation
+* **POST /bookings/{bookingId}/fulfillments** call using the bookingId returned in the POST /bookings invocation 
+* optionally (in case of Code=200 in response to the previous API call) **GET /bookings/{bookingId}** call using the bookingId returned in the POST /bookings invocation
 
 
 Scenario notes:
@@ -26,7 +26,8 @@ Scenario notes:
 
 ![Fulfillment fields](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Fulfillement%20required%20data.png)
 
-The Fulfillment can be retrieved directly in the response of the POST /bookings/{bookingId}/fulfillments invocation in case of synchronous production and delivery of the 
+The Fulfillment can be retrieved directly in the response of the POST /bookings/{bookingId}/fulfillments invocation in case of synchronous production and delivery of the fulfillmentDocument. It is possible also to deliver the fulfillmentDocument asynchronously. In this case the POST /bookings/{bookingId}/fulfillments can return a Code = 202 and a response containing optionally only a **warnings **section.
+The fullfillment can be retrieved with a GET /bookings/{bookingId} API call
 
 The fulfillemt minimum elements to be displayed are
 
