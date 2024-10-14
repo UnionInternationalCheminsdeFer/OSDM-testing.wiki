@@ -61,9 +61,34 @@ POST /bookings/{bookingId}/fulfillments response should respect the following re
    `}]`
 
 ## Verifications inside the pdf document
-TODO
-* passenger data cross verifications
-* purchaser data cross verifications
+TBD
+
+* passenger data contained in the document should match the fulfillment document provider supported data subset of the last version of the passenger received by the provider via the POST /bookings or the PATCH /bookings/{bookingId}/passengers/{passengerId} API call. In this scenario (no patch) the data should match the data contained in POST /bookings request e.g.
+
+  `"passengerSpecifications": [` \
+    `{` \
+      `"externalRef": "111111",` \
+      `"dateOfBirth": "2000-02-02",` \
+      `"detail": {` \
+        `"firstName": "PassName1",` \
+        `"lastName": "PassSurname1",` \
+        `"email": "test1@test.it",` \
+        `"phoneNumber": "1111111"` \
+      `},` \
+      `"type": "PERSON",` \
+      `"gender": "MALE"` \
+    `}` \
+  `]` \
+
+* purchaser data contained in the document should match the fulfillment document provider supported data subset of the last version of the purchaser received by the provider via the POST /bookings or the PATCH /bookings/{bookingId}/purchaser API call. In this scenario (no patch) the data should match the data contained in POST /bookings request e.g.
+
+{"detail":    {
+      "firstName": "Name1Changed",
+      "lastName": "Surname1Changed",
+      "email": "test@test.it",
+      "phoneNumber": "10101010"
+   }}
+
 * offer data cross verifications
 * price data cross verifications
 * accomodation cross verifications
