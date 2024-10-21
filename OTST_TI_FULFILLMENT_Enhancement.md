@@ -7,7 +7,7 @@ The scenario presumes that the following API calls have already been invoked:
 The scenario includes
 
 * **POST /bookings/{bookingId}/fulfillments** call using the bookingId returned in the POST /bookings invocation 
-* optionally (in case of Code=200 in response to the previous API call) **GET /bookings/{bookingId}** call using the bookingId returned in the POST /bookings invocation
+* optionally (in case of Code=202 in response to the previous API call) **GET /bookings/{bookingId}** call using the bookingId returned in the POST /bookings invocation
 
 
 Scenario notes:
