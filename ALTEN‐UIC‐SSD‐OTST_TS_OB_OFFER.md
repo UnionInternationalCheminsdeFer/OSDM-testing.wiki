@@ -104,42 +104,90 @@ Existing validation :
 - Status code 200
 - checkFulFilledBooking
 
+New validation :
+- Booking ID: response.booking.id
+- Booking Code: response.booking.bookingCode
+- External Reference: response.booking.externalRef
+- Created On: response.booking.createdOn
+- Provisional Price: response.booking.provisionalPrice.amount response.booking.provisionalPrice.currency
+- ConfirmedPrice: response.booking.confirmedPrice.amount response.booking.confirmedPrice.currency
+- Number of Passengers: response.booking.passengers.length
+- **Passenger passengerIndex Details:**
+  - Passenger ID: passenger.id
+  - Type: passenger.type
+  - Date of Birth: passenger.dateOfBirth
+  - Cards: passenger.cards
+- **Trip tripIndex Summary: trip.summary**
+  - Trip ID: trip.id
+  - Direction: trip.direction
+  - Start Time: trip.startTime
+  - End Time: trip.endTime
+  - Duration: trip.duration
+  - Distance: trip.distance meters`);
+  - **Leg legIndex Details:**
+	  - Leg ID: leg.id
+	  - Start Stop Place Name: leg.timedLeg.start.stopPlaceName
+	  - End Stop Place Name: leg.timedLeg.end.stopPlaceName
+	  - Start Time: leg.timedLeg.start.serviceDeparture.timetabledTime
+	  - End Time: leg.timedLeg.end.serviceArrival.timetabledTime
+	  - Vehicle Numbers: leg.timedLeg.service.vehicleNumbers
+	  - Line Numbers: leg.timedLeg.service.lineNumbers
 
 ## 1.4 Variables
 ### 1.4.1 New variables
+- admissionPart.price.amount
+- admissionPart.price.currency
+- admissionPart.summary
+- leg.id
+- leg.timedLeg.end.serviceArrival.timetabledTime
+- leg.timedLeg.end.stopPlaceName
+- leg.timedLeg.service.lineNumbers
+- leg.timedLeg.service.vehicleNumbers
+- leg.timedLeg.start.serviceDeparture.timetabledTime
+- leg.timedLeg.start.stopPlaceName
 - offer.offerSummary.minimalPrice.amount
+- offer.offerSummary.overallAccommodationSubType
+- offer.offerSummary.overallAccommodationType
 - offer.offerSummary.overallFlexibility
 - offer.offerSummary.overallServiceClass.name
 - offer.offerSummary.overallTravelClass
-- offer.offerSummary.overallAccommodationType
-- offer.offerSummary.overallAccommodationSubType
-- admissionPart.summary
-- admissionPart.price.amount
-- admissionPart.price.currency
-- reservation.id
-- reservation.summary
-- reservation.createdOn
-- reservation.validFrom
-- reservation.validUntil
-- reservation.price.amount
-- reservation.price.currency
+- passenger.cards
+- passenger.dateOfBirth
+- passenger.id
+- passenger.type
+- product.isTrainBound
 - product.summary
 - product.type
-- product.isTrainBound
+- reservation.createdOn
+- reservation.id
+- reservation.price.amount
+- reservation.price.currency
+- reservation.summary
+- reservation.validFrom
+- reservation.validUntil
 - response.anonymousPassengerSpecifications.length
 - response.anonymousPassengerSpecifications.map
-- response.anonymousPassengerSpecifications.map
-- trip.summary
+- response.booking.bookingCode
+- response.booking.confirmedPrice.amount
+- response.booking.confirmedPrice.currency
+- response.booking.createdOn
+- response.booking.externalRef
+- response.booking.id
+- response.booking.passengers.length
+- response.booking.provisionalPrice.amount
+- response.booking.provisionalPrice.currency
+- trip.direction
+- trip.distance
+- trip.duration
+- trip.endTime
+- trip.id
 - trip.legs.length
 - trip.startTime
-- trip.endTime
-- leg.timedLeg.start.stopPlaceName
-- leg.timedLeg.end.stopPlaceName
-- leg.timedLeg.service.vehicleNumbers
-- leg.timedLeg.service.lineNumbers
-
+- trip.summary
 
 ## 1.5 Library update (function.js implementation)
 Existing methods has been analysed to keep the format for new method 
 Below is the list of the new methods to implement with parameters
 - displayOfferResponse
+- displayBookingResponse
+- displayFulFilledBookig
