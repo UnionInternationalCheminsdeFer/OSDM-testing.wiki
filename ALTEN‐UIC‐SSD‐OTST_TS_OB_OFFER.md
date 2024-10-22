@@ -18,6 +18,7 @@ Existing validation :
 - Status code 200
 - validateOfferConformsToOfferSearchCriteria
 - validateOfferResponse
+
 New validation :
 - **Offer index Details:**
     - Minimal Price amount: offer.offerSummary.minimalPrice.amount
