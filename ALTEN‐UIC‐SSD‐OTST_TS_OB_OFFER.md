@@ -48,15 +48,15 @@ New validation :
     - **Number of passengers: response.anonymousPassengerSpecifications.length**
         - Type: response.anonymousPassengerSpecifications.map
         - Cards: response.anonymousPassengerSpecifications.map
-        - Trip tripIndex Summary: trip.summary
+        - **Trip tripIndex Summary:**
         - Number of trip legs: trip.legs.length
         - Start Time: trip.startTime
         - End Time: trip.endTime
-            - Leg legIndex Details:
-                - Start Stop Place Name: leg.timedLeg.start.stopPlaceName
-                - End Stop Place Name: leg.timedLeg.end.stopPlaceName
-                - Vehicle Numbers: leg.timedLeg.service.vehicleNumbers
-                - Line Numbers: leg.timedLeg.service.lineNumbers
+        - Leg legIndex Details:
+            - Start Stop Place Name: leg.timedLeg.start.stopPlaceName
+            - End Stop Place Name: leg.timedLeg.end.stopPlaceName
+            - Vehicle Numbers: leg.timedLeg.service.vehicleNumbers
+            - Line Numbers: leg.timedLeg.service.lineNumbers
 ### 1.3.2 Get Place Maps for Reservation of Offer (Bileto env)
 Endpoint : GET /availabilities/place-map
 Existing validation : 
