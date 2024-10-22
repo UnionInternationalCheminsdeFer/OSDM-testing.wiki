@@ -66,6 +66,34 @@ Endpoint : POST /bookings
 Existing validation : 
 - Status code 200
 - validateBookingResponse
+
+New validation :
+- Booking ID: response.booking.id
+- Booking Code: response.booking.bookingCode
+- External Reference: response.booking.externalRef
+- Created On: response.booking.createdOn
+- Provisional Price: response.booking.provisionalPrice.amount response.booking.provisionalPrice.currency
+- Number of Passengers: response.booking.passengers.length
+- **Passenger passengerIndex Details:**
+  - Passenger ID: passenger.id
+  - Type: passenger.type
+  - Date of Birth: passenger.dateOfBirth
+  - Cards: passenger.cards
+- **Trip tripIndex Summary: trip.summary**
+  - Trip ID: trip.id
+  - Direction: trip.direction
+  - Start Time: trip.startTime
+  - End Time: trip.endTime
+  - Duration: trip.duration
+  - Distance: trip.distance meters`);
+  - **Leg legIndex Details:**
+	  - Leg ID: leg.id
+	  - Start Stop Place Name: leg.timedLeg.start.stopPlaceName
+	  - End Stop Place Name: leg.timedLeg.end.stopPlaceName
+	  - Start Time: leg.timedLeg.start.serviceDeparture.timetabledTime
+	  - End Time: leg.timedLeg.end.serviceArrival.timetabledTime
+	  - Vehicle Numbers: leg.timedLeg.service.vehicleNumbers
+	  - Line Numbers: leg.timedLeg.service.lineNumbers
 ### 1.3.4 Generate and send a post fulfillment request
 Endpoint : POST /bookings/{{booking_id}}/fulfillments
 Existing validation : 
