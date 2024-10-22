@@ -18,11 +18,6 @@ Existing validation :
 - Status code 200
 - validateOfferConformsToOfferSearchCriteria
 - validateOfferResponse
-### 1.3.2 Get Place Maps for Reservation of Offer (Bileto env)
-Endpoint : GET /availabilities/place-map
-Existing validation : 
-- Status code 200
-
 New validation :
 - **Offer index Details:**
     - Minimal Price amount: offer.offerSummary.minimalPrice.amount
@@ -61,6 +56,10 @@ New validation :
                 - End Stop Place Name: leg.timedLeg.end.stopPlaceName
                 - Vehicle Numbers: leg.timedLeg.service.vehicleNumbers
                 - Line Numbers: leg.timedLeg.service.lineNumbers
+### 1.3.2 Get Place Maps for Reservation of Offer (Bileto env)
+Endpoint : GET /availabilities/place-map
+Existing validation : 
+- Status code 200
 ### 1.3.3 Generate and send a post booking request
 Endpoint : POST /bookings
 Existing validation : 
