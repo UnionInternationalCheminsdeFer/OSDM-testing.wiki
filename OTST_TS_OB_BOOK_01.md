@@ -6,3 +6,8 @@ Based on config file parameters, select the first offer which fit parameters cri
 For the first delivery, only one criteria will be triggered : "overallFlexibility", in a futur evolution more criterias could be added like (isTrainBound, isReturnProduct, includedReservations, throughTicketTags...)
 ## Step 2: Validation of the booking replay
 Once the offer is selected, the scenario sends a **Post/bookings/{bookingId}/booked-offers** to create a bookedOffers from offers and adds them in a booking.
+- Return Code : Check return code
+If 200 : check following parameters:
+- Warning : check if some wrning are p^rovided. If yes display in the report the warning for information.
+- bookedOfferIds : Check that the paratemer is returned not empty.
+Then check then that the offerbooked is consistent withe the offer the customer selected
