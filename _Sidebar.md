@@ -7,6 +7,7 @@
     * [OTST_TS_OB_OFER_01 : Generic Offer display & validation](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_OFER_01)
     * [OTST_TS_OB_RFND_05_Generic_Reason_Code](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_RFND_05_Generic_Reason_Code)
 * [SFRs WIP](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/SFRs)
+    * [OTST_TS_OB_MULTI_LEG_1 ](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_BOOK_01)
     * [OTST_TS_OB_MULTI_LEG_1 ](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_MULTI_LEG_1)
     * [OTST_TS_OB_MULTI_PAX_1 ](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_OB_MULTI_PAX_1)
     * [OTST_TI_FULFILLMENT_Enhancement ](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TI_FULFILLMENT_Enhancement)
