@@ -11,3 +11,5 @@ Once the offer is selected, the scenario sends a **Post/bookings/{bookingId}/boo
   - Warning : check if some wrning are p^rovided. If yes display in the report the warning for information.
   - bookedOfferIds : Check that the paratemer is returned not empty.
   - Then check then that the offerbooked is consistent with the offer the customer selected
+    Based on the following data struture diagramm 
+![OSDM data structure diagramm](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/blob/master/images/logo/Offer%20display%20and%20validation%20SFR%20data%20structure.png)
