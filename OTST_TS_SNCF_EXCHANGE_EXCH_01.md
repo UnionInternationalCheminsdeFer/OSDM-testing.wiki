@@ -11,8 +11,11 @@ Scenario with an offer request based on a trip specification for a passenger, bo
 4.Generate and send a get booking request
 
 5.Generate and send a post exchange offers request
+
 6.Generate and send a post exchange operations request
+
 7.Generate and send a post fulfillment request
+
 8.Generate and send a get booking request
 
 # Example data for the exchange request
