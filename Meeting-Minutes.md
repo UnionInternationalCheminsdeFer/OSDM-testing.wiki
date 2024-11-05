@@ -1,5 +1,29 @@
 # Meeting Minutes
 
+## 2024-05-11
+
+Josef trying to catch Tim ASAP to deliver changes on data_file
+Alten will deliver scenarios without changes not to be delayed
+
+OTST_TS_OB_BOOK_01
+flexibility - configurable by data_file in scenario section, but must default to "not set" - take first of offers. Also it is not used in request, only response is filtered by it.
+
+OTST_TS_OB_OFER_01
+Anthony fixing corner case issue
+
+Bileto working on removal requirement to use place-map before post booking to align with Sqills default steps.
+
+OTST_TS_SNCF_PAX_INFO_UPD
+Anthony started work - testing with postman on real data.
+
+OTST_TI_FULFILLMENT_Enhancement
+Waiting for data_file changes.
+Suggestion to check that offer parts are exchangable or fail.
+
+Bileto - check feasibility of basic Exchange Flow support for sandbox.
+
+Josef provides Anthony with trip specification for multi-leg trip
+
 ## 2024-09-24
 
 * #4 file format proposal reviewed and agreed
