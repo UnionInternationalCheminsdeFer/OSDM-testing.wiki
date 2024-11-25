@@ -44,5 +44,6 @@ Select one parameter supported and one not supported, and send one update reques
 Send a get booking to check the supported element was updated
 
 Stage 3 - Step 3/4:
+
 For the passenger name, update 1 character, check the response code and made a GET booking to verify the name
 Made the same step for an update of 2, 3 and 4 characters.
