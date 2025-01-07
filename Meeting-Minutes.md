@@ -1,5 +1,11 @@
 # Meeting Minutes
 
+## 2025-01-07
+
+* Patrick tested ChatGPT for code review, feedback provided to developers to be used or discarded
+* data file - document format on testing.osdm.io, possibly JSON Schema
+* data file must usage must distinguish null and undefined properties
+
 ## 2024-05-11
 
 Josef trying to catch Tim ASAP to deliver changes on data_file
