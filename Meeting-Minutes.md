@@ -5,6 +5,8 @@
 * Patrick tested ChatGPT for code review, feedback provided to developers to be used or discarded
 * data file - document format on testing.osdm.io, possibly JSON Schema
 * data file must usage must distinguish null and undefined properties
+* provide Anthony with trip search examples for maximal number of legs
+* night train testing - need imput from RUs
 
 ## 2024-05-11
 
