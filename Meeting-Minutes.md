@@ -1,5 +1,13 @@
 # Meeting Minutes
 
+## 2025-01-14
+
+* Data file being finalized
+* Sqills has Version header to select 3.0 or 3.4 on sandbox
+* Booking externalRef to allow empty value
+* Multi-pax requests are already supported, need more validations if there are more age/discound groups of passengers
+* prototype of JSON Schema presented; when data file format is stable, validation will be integrated to scenarios using native support of Postman
+
 ## 2025-01-07
 
 * Patrick tested ChatGPT for code review, feedback provided to developers to be used or discarded
