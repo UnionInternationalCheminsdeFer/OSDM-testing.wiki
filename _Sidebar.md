@@ -14,6 +14,6 @@
     * [OTST_TS_SNCF_PAX_INFO_UPD ](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_SNCF_PAX_INFO_UPD)
     * [OTST_TS_SNCF_EXCHANGE_EXCH_01](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTST_TS_SNCF_EXCHANGE_EXCH_01)
     * https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/wiki/OTSTS_OBB_Night-Train_Sales-and-Refund-All-use-case
-* [SSDs](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/SSDs)
+    * [SSDs](/UnionInternationalCheminsdeFer/OSDM-testing/wiki/SSDs)
     * [ALTEN‐UIC‐SSD‐OTST_TS_OB_OFFER](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/wiki/ALTEN%E2%80%90UIC%E2%80%90SSD%E2%80%90OTST_TS_OB_OFFER)
     * [ALTEN‐UIC‐SSD‐OTST_TS_OB_RFND](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing/wiki/ALTEN%E2%80%90UIC%E2%80%90SSD%E2%80%90OTST_TS_OB_RFND)
