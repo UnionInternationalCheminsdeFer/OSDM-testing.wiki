@@ -23,8 +23,8 @@ Locate `BERTH` or `COUCHETTE` offers in response
 *  `reservationOfferParts.availablePlaces.accommodationType` is `BERTH `or `COUCHETTE` and `accommodationSubType` is `COMPARTMENT` **This is a private compartment offer** 
 
 **Checks for _Private_ Compartment offer**
-* admissionOfferParts.minGroupItemsToBeBooked = 1 and admissionOfferParts.maxGroupItemsToBeBooked = 1. 
-* reservationGroup.reservationRefs.id points out a reservationOfferPart with accommodationType `BERTH `or `COUCHETTE` and accommodationSubType = 'COMPARTMENT'
+* `admissionOfferParts.minGroupItemsToBeBooked` = 1 and `admissionOfferParts.maxGroupItemsToBeBooked` = 1. 
+* `reservationGroup.reservationRefs.id` points out a reservationOfferPart with accommodationType `BERTH `or `COUCHETTE` and accommodationSubType = 'COMPARTMENT'
 
 * reservationOfferParts.numberOfPrivateCompartments > 0
 
@@ -32,18 +32,18 @@ Locate `BERTH` or `COUCHETTE` offers in response
 
 * All passengers referenced in reservationOfferPart.passengerRefs
 * All passengers referenced in admissionOfferParts.passengerRefs
-* offerSummary.overallAccommodationType = `BERTH` or `COUCHETTE`
+* `offerSummary.overallAccommodationType` = `BERTH` or `COUCHETTE`
 
 **Checks for _bed in_ compartment offer**
-* admissionOfferParts.minGroupItemsToBeBooked = 1 and admissionOfferParts.maxGroupItemsToBeBooked = 1. 
-* reservationGroup.reservationRefs.id points out a reservationOfferPart with accommodationType `BERTH `or `COUCHETTE`and accommodationSubType != COMPARTMENT
+* `admissionOfferParts.minGroupItemsToBeBooked` = 1 and `admissionOfferParts.maxGroupItemsToBeBooked` = 1. 
+* `reservationGroup.reservationRefs.id` points out a reservationOfferPart with accommodationType `BERTH `or `COUCHETTE`and accommodationSubType != `COMPARTMENT`
 
-* reservationOfferParts.numberOfPrivateCompartments = 0
-* reservationOfferParts.offerMode = `INDIVIDUAL`
+* `reservationOfferParts.numberOfPrivateCompartments` = 0
+* `reservationOfferParts.offerMode` = `INDIVIDUAL`
 * One admissionOfferParts and reservationOfferParts for each passenger
-* Only one passenger referenced in reservationOfferPart.passengerRefs
-* At least one of `MEN`, `LADIES`, `MIXED` in  reservationOfferParts.availablePlaces.placeProperties
-* offerSummary.overallAccommodationType = `BERTH` or `COUCHETTE`
+* Only one passenger referenced in `reservationOfferPart.passengerRefs`
+* At least one of `MEN`, `LADIES`, `MIXED` in  `reservationOfferParts.availablePlaces.placeProperties`
+* `offerSummary.overallAccommodationType` = `BERTH` or `COUCHETTE`
 
 ## Assertions(POST /bookings ) :
 ### Bed in compartment
@@ -93,10 +93,10 @@ Locate `BERTH` or `COUCHETTE` offers in response
 * Start to do the day train assertions on the booking response 
 
 Additional assertions for _Bed in_ compartment:
-* bookedOffers.admissions.offerMode = `INDIVIDUAL`
-* bookedOffers.reservations.offerMode = `INDIVIDUAL`
-* accommodationType = `BERTH` or `COUCHETTE`
-* accommodationSubType != `COMPARTMENT`
+* `bookedOffers.admissions.offerMode` = `INDIVIDUAL`
+* `bookedOffers.reservations.offerMode` = `INDIVIDUAL`
+* `accommodationType`= `BERTH` or `COUCHETTE`
+* `accommodationSubType` != `COMPARTMENT`
 * One placeNumber given
 
 
@@ -145,10 +145,10 @@ Additional assertions for _Bed in_ compartment:
 * Start to do the day train assertions on the booking response 
 
 Additional assertions for _Private_ compartment:
-* bookedOffers.admissions.offerMode = `COLLECTIVE`
-* bookedOffers.reservations.offerMode = `COLLECTIVE`
-* accommodationType = `BERTH` or `COUCHETTE`
-* accommodationSubType = `COMPARTMENT`
+* `bookedOffers.admissions.offerMode`= `COLLECTIVE`
+* `bookedOffers.reservations.offerMode` = `COLLECTIVE`
+* `accommodationType` = `BERTH` or `COUCHETTE`
+* `accommodationSubType` = `COMPARTMENT`
 * placeNumbers more than one number e.g 16-18
 
 ## Post booking assertions
