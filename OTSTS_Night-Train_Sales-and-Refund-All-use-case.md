@@ -1,6 +1,6 @@
 
 # Description
-The scenario will request offers for Night trains based on the parameters set in the Trip file (Date hour of departure, O&D, Passenger type, etc..;) Not knowing the type of offer sent back, the scenario will analyze the response to provide information on the number of offers provided in the "OfferCollectionResponse".
+The scenario will request offers for Night trains based on the parameters set in the Trip file (Date hour of departure, O&D, Passenger type, etc..;) Not knowing the type of offer sent back, the scenario will analyze the response to provide information on the number of offers provided in the "OfferCollectionResponse" and locate typical Night train offers.
 
 ## Senarios
 Two types of night train offers will be checked. Probably divided in two separate scenarios.
