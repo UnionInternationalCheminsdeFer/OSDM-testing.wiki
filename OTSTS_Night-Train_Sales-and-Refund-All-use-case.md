@@ -4,7 +4,7 @@ The scenario will request offers for Night trains based on the parameters set in
 
 ## Senarios
 Two types of night train offers will be checked. Probably divided in two separate scenarios.
-* Bed in compartment
+* Bed/Couchette in compartment
 * Private compartment
 
 Same steps shall be passed through, as for the normal day train scenario.
@@ -13,6 +13,7 @@ Same steps shall be passed through, as for the normal day train scenario.
 * Add purchaser and traveler details
 * Fulfill
 * Refund
+The offer scenarios check the TLT ticket model with reservations connected by reference to an admission.
 
 ## Assertions(POST /offers response) :
 * Start to do the day train assertions on the offer response 
