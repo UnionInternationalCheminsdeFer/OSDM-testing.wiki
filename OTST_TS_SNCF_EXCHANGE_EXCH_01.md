@@ -29,7 +29,7 @@ PS: the scenario will not include partial refunds yet, nor adding new passengers
     1. Perform same validation as done on previous scenarios
     2. When getting the booking, if the offerParts are not exchangeable (offerPart.exchangeable is 'NO'), the test suite should stop with a explicit error. The scenario should be supplied with information allowing exchange.
 2. **Step 5: Get exchange offers**
-    1. In the request:
+    1. **In the request**:
         1. Pass all fulfillment ids of the booking
         2. Pass an overrule code if provided in scenario data_file
         3. Anonymous passenger specs should be the same as previous offer
@@ -52,7 +52,7 @@ PS: the scenario will not include partial refunds yet, nor adding new passengers
 }
 ```
 
-   2. In response:
+   2. **In response**:
         1. Check that the returned impacted fulfillments in response are the same as those requested when getting exchange offers
         2. Exchange offers : exchangePrice (price of new offer + exchangeFees - price of previous offer) and exchangeFees and refundableAmount (if the new offer price + fees is less than previous offer).
         3. Check that exchangeFees are consistent with the afterSalesConditions for the previously sold offer
