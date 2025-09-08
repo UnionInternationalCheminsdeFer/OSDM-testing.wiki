@@ -25,10 +25,8 @@ Locate `BERTH` or `COUCHETTE` offers in response
 
 **Checks for _Private_ Compartment offer**
 * `admissionOfferParts.minGroupItemsToBeBooked` = 1 and `admissionOfferParts.maxGroupItemsToBeBooked` = 1. 
-* `reservationGroup.reservationRefs.id` points out a reservationOfferPart with accommodationType `BERTH `or `COUCHETTE` and accommodationSubType = 'COMPARTMENT'
-
+* `reservationGroup.reservationRefs.id` points out a reservationOfferPart with accommodationType `BERTH `or `COUCHETTE`
 * reservationOfferParts.numberOfPrivateCompartments > 0
-
 * reservationOfferParts.offerMode = `COLLECTIVE`
 
 * All passengers referenced in reservationOfferPart.passengerRefs
@@ -37,8 +35,7 @@ Locate `BERTH` or `COUCHETTE` offers in response
 
 **Checks for _bed in_ compartment offer**
 * `admissionOfferParts.minGroupItemsToBeBooked` = 1 and `admissionOfferParts.maxGroupItemsToBeBooked` = 1. 
-* `reservationGroup.reservationRefs.id` points out a reservationOfferPart with accommodationType `BERTH `or `COUCHETTE`and accommodationSubType != `COMPARTMENT`
-
+* `reservationGroup.reservationRefs.id` points out a reservationOfferPart with accommodationType `BERTH `or `COUCHETTE`
 * `reservationOfferParts.numberOfPrivateCompartments` = 0
 * `reservationOfferParts.offerMode` = `INDIVIDUAL`
 * One admissionOfferParts and reservationOfferParts for each passenger
@@ -97,7 +94,7 @@ Additional assertions for _Bed in_ compartment:
 * `bookedOffers.admissions.offerMode` = `INDIVIDUAL`
 * `bookedOffers.reservations.offerMode` = `INDIVIDUAL`
 * `accommodationType`= `BERTH` or `COUCHETTE`
-* `accommodationSubType` != `COMPARTMENT`
+* reservationOfferParts.numberOfPrivateCompartments = 0
 * One placeNumber given
 
 
@@ -149,8 +146,8 @@ Additional assertions for _Private_ compartment:
 * `bookedOffers.admissions.offerMode`= `COLLECTIVE`
 * `bookedOffers.reservations.offerMode` = `COLLECTIVE`
 * `accommodationType` = `BERTH` or `COUCHETTE`
-* `accommodationSubType` = `COMPARTMENT`
-* placeNumbers more than one number e.g 16-18
+* reservationOfferParts.numberOfPrivateCompartments > 0
+* amount of placeNumbers = amount of passengerRefs
 
 ## Post booking assertions
 To validate all next steps we can run same assertions as for day trains
