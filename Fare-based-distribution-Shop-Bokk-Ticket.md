@@ -9,7 +9,7 @@ The trip is based on a single outbound leg
 1. Generate and send a post offer request with a trip specification 
    - indicate FARE_ADMISSION in offerSearchCriteria->offerParts
    - set isPartOfInternationalTrip to true
-   - add requestedSections fron a fare connection point to a station (fitting to the trip specification)
+   - add requestedSections from a fare connection point to a station (fitting to the trip specification)
 2. Generate and send a post booking request
 3. Generate and send a post fulfillment request
 4. Generate and send a get booking request
