@@ -11,7 +11,8 @@ The trip is based on a single outbound leg
    - set isPartOfInternationalTrip to true
    - add requestedSections from a fare connection point to a station (fitting to the trip specification)
 2. Generate and send a post booking request
-3. Generate and send a post fulfillment request
+3a. Generate and send a post fulfillment request
+3b. request the fulfillment via get fulfillment
 4. Generate and send a get booking request
 5. Generate and send a post refund offer request
 6. Generate and send a get refund offer request
@@ -31,7 +32,8 @@ The trip is based on a single outbound leg
    - travelValidityConstraint must be provided
    - for rail involvedTCOs must be provided
    - fare type must be ADMISSION
-
+3b. request the fulfillment
+   - the fulfillment documents are missing or empty
 
 
 
