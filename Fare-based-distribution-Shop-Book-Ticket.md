@@ -21,6 +21,7 @@ The trip is based on a single outbound leg
 9. Generate and send a get booking request
 ## Example data
 
+
 ## Suggested Validations per step
 1. Generate and send a post offer request with a trip specification 
    - One or more fares should be provided
