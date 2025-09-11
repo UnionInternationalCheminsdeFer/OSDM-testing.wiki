@@ -5,7 +5,7 @@ The scenario will request offers for Night trains based on the parameters set in
 ## Senarios
 Two types of night train offers will be checked. Probably divided in two separate scenarios.
 * Bed/Couchette in compartment
-* Private compartment
+* Private compartment for seats, couchettes and birth
 
 Same steps shall be passed through, as for the normal day train scenario.
 * Search offers
@@ -20,8 +20,7 @@ The offer scenarios check the TLT ticket model with reservations connected by re
 
 ### In addition for Night train offers. 
 Locate `BERTH` or `COUCHETTE` offers in response
-*  `reservationOfferParts.availablePlaces.accommodationType` is `BERTH `or `COUCHETTE` and `accommodationSubType` != `COMPARTMENT` **This is a bed in compartment offer**
-*  `reservationOfferParts.availablePlaces.accommodationType` is `BERTH `or `COUCHETTE` and `accommodationSubType` is `COMPARTMENT` **This is a private compartment offer** 
+*  `reservationOfferParts.availablePlaces.accommodationType` is `BERTH `or `COUCHETTE` 
 
 **Checks for _Private_ Compartment offer**
 * `admissionOfferParts.minGroupItemsToBeBooked` = 1 and `admissionOfferParts.maxGroupItemsToBeBooked` = 1. 
@@ -33,15 +32,20 @@ Locate `BERTH` or `COUCHETTE` offers in response
 * All passengers referenced in admissionOfferParts.passengerRefs
 * `offerSummary.overallAccommodationType` = `BERTH` or `COUCHETTE`
 
-**Checks for _bed in_ compartment offer**
+**Checks for _BERTH_ compartment offer**
 * `admissionOfferParts.minGroupItemsToBeBooked` = 1 and `admissionOfferParts.maxGroupItemsToBeBooked` = 1. 
-* `reservationGroup.reservationRefs.id` points out a reservationOfferPart with accommodationType `BERTH `or `COUCHETTE`
-* `reservationOfferParts.numberOfPrivateCompartments` = 0
-* `reservationOfferParts.offerMode` = `INDIVIDUAL`
-* One admissionOfferParts and reservationOfferParts for each passenger
-* Only one passenger referenced in `reservationOfferPart.passengerRefs`
+* `reservationGroup.reservationRefs.id` points out a reservationOfferPart with accommodationType `BERTH`
+* `reservationOfferParts.numberOfPrivateCompartments` = 0 or null
 * At least one of `MEN`, `LADIES`, `MIXED` in  `reservationOfferParts.availablePlaces.placeProperties`
-* `offerSummary.overallAccommodationType` = `BERTH` or `COUCHETTE`
+* `offerSummary.overallAccommodationType` = `BERTH`
+
+**Checks for _COUCHETTE_ compartment offer**
+* `admissionOfferParts.minGroupItemsToBeBooked` = 1 and `admissionOfferParts.maxGroupItemsToBeBooked` = 1. 
+* `reservationGroup.reservationRefs.id` points out a reservationOfferPart with accommodationType `COUCHETTE`
+* `reservationOfferParts.numberOfPrivateCompartments` = 0 or null
+* At least one of `MEN`, `LADIES`, `MIXED` in  `reservationOfferParts.availablePlaces.placeProperties`
+* `offerSummary.overallAccommodationType` = `COUCHETTE`
+
 
 ## Assertions(POST /bookings ) :
 ### Bed in compartment
@@ -60,10 +64,11 @@ Locate `BERTH` or `COUCHETTE` offers in response
                             "passengerRefs": [
                                 "P1"
                             ],
-                            "accommodationType": "BERTH",
-                            "accommodationSubType": "ANY_SEAT",
-                            "placeProperties": [
-                                "MIXED"
+                            "accommodationType": "BERTH",             <== From offer response
+                            "accommodationSubType": "ANY_SEAT",       <== From offer response
+                            "placeProperties": [                      
+                                "MIXED",                              <== One of gender placeProperties in offer response "MEN", "LADIES" or "MIXED"
+                                "UPPER"                               <== If wanted not needed
                             ]
                         }
                     ],
