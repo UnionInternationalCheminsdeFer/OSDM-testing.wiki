@@ -101,6 +101,7 @@ Additional assertions for _Bed in_ compartment:
 * `accommodationType`= `BERTH` or `COUCHETTE`
 * reservationOfferParts.numberOfPrivateCompartments = 0
 * One placeNumber given
+* verify that the selected gender placeProperties from the request is equal to one actually booked present in the response
 
 
 ### Private compartment 
