@@ -63,8 +63,17 @@ PS: the scenario will not include partial refunds yet, nor adding new passengers
     1. The previous fulfillment’s status should be EXCHANGE_ONGOING
     2. The provisional amount of the booking should be equal to the exchangePrice (if previous offer is more expensive, we should check provisionalRefundableAMount)
     3. exchangeOperations contains the new exchange operation
+
+## Confirm the exchange offer
 5. **Step 8: POST fulfillments**
     1. New fulfillment should be at least CONFIRMED
     2. Previous fulfillments should be exchanged
 6. **Step 9: Get booking**
     1. Check that the new offerParts' status is at least CONFIRMED and previous one are EXCHANGED
+
+## Delete the exchange offer
+5. **Step 8: DELETE exchange operation** `/bookings/{bookingId}/exchange-operations/{exchangeOperationId}`
+    1. Check that it returns a 204 with no content
+6. **Step 9: Get booking**
+    1. Check that the original offerParts status is back to FULFILLED
+    2. Original fulfillments status also back to FULFILLED
